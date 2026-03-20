@@ -1,0 +1,21 @@
+# --- MYCELIUM CORE: DEPENDÊNCIAS INDUSTRIAIS ---
+
+# Engine de Tensores (Core)
+# Requerido >= 2.0 para suporte a MPS, Funcionalidades de Grafo e Einsum Otimizado
+torch>=2.0.0
+numpy>=1.24.0
+
+# Processamento e Utilidades
+# typing_extensions para suporte rigoroso a Type Hinting em Python 3.10
+typing_extensions>=4.5.0
+
+# --- FERRAMENTAS DE DESENVOLVIMENTO E PESQUISA ---
+
+# Barra de progresso para o loop de Difusão (Opcional, mas recomendado para main.py)
+tqdm>=4.65.0
+
+# Testes Unitários e Estresse de Lesão
+pytest>=7.3.0
+
+# Visualização (Para plotar a evolução da Areia e o Meta-Nervo)
+matplotlib>=3.7.0
